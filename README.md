@@ -1,2 +1,2 @@
 # portfolio-bugs
-Bug tracker for my portfolio
+Here I track all my bugs for my portfolio website
